@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="result"></div>
+    <script>
+        let pattern = '';
+        let a = Number(prompt("Enter the length of the Pattern"));
+        for(i=1;i<=a;i++)
+        {
+            if(i%2==0){
+                i=i-1;
+                 pattern = '';
+                let c= i+2;
+                if(i==1)c=1
+                if(i>2) {
+                    c=c+i-2;
+                }
+                for(let j=1;j<=c;j+=2){
+                    pattern+=` ${j}`;
+                }
+                document.getElementById("result").innerHTML +=`<pre>${pattern}</pre>`;  
+                i=i+1;
+            }else{
+                 pattern = '';
+                let c= i+2;
+                if(i==1)c=1
+                if(i>2) {
+                    c=c+i-2;
+                }
+                for(let j=1;j<=c;j+=2){
+                    pattern+=` ${j}`;
+                }
+                document.getElementById("result").innerHTML +=`<pre>${pattern}</pre>`;  
+            }
+           
+        }
+        
+    </script>
+</body>
+</html>

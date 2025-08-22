@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="result"></div>
+    <script>
+        let a = Number(prompt("Enter the First Number to make a Calculation"));
+        let b = Number(prompt("Enter the Second Number to Complete the Calculation"));
+        let operand = (prompt("Enter the operand to perform the Calculation(+,-,*,/) "));
+
+        if(operand == "+") {
+            document.getElementById("result").innerHTML = "The result is: " + (a + b);
+        } else if(operand == "-") {
+            document.getElementById("result").innerHTML = "The result is: " + (a - b);
+        } else if(operand == "*") {
+            document.getElementById("result").innerHTML = "The result is: " + (a * b);
+        } else if(operand == "/") {
+            document.getElementById("result").innerHTML = "The result is: " + (a / b);
+        } else {
+            document.getElementById("result").innerHTML = "Invalid operand";
+        }
+
+    </script>
+</body>
+</html>
